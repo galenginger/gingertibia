@@ -1,0 +1,7022 @@
+[
+    {
+        "name":  "Abyssal Calamary",
+        "minLevel":  100,
+        "charmPoints":  15,
+        "effort":  "Medium",
+        "rapidRecommended":  "Helpful",
+        "location":  "Seacrest Birthing Grounds, Seacrest Central Room",
+        "notes":  "Variable respawn with Crustacea Gigantica"
+    },
+    {
+        "name":  "Acid Blob",
+        "minLevel":  50,
+        "charmPoints":  25,
+        "effort":  "Medium",
+        "rapidRecommended":  "Helpful",
+        "location":  "Yalahar Alchemist +1",
+        "notes":  "-"
+    },
+    {
+        "name":  "Acolyte of Darkness",
+        "minLevel":  100,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Drefia",
+        "notes":  "During Lightbearer Event"
+    },
+    {
+        "name":  "Acolyte of the Cult",
+        "minLevel":  80,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Yalahar Magician, Goroma",
+        "notes":  "-"
+    },
+    {
+        "name":  "Adept of the Cult",
+        "minLevel":  80,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Yalahar Magician, Goroma",
+        "notes":  "-"
+    },
+    {
+        "name":  "Adult Goanna",
+        "minLevel":  500,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Issavi Surface",
+        "notes":  "-"
+    },
+    {
+        "name":  "Adventurer",
+        "minLevel":  30,
+        "charmPoints":  15,
+        "effort":  "Medium",
+        "rapidRecommended":  "Yes",
+        "location":  "Venore surroundings",
+        "notes":  "<a href='https://imgur.com/h577v9D' target='_blank'>Fire bombs</a>"
+    },
+    {
+        "name":  "Afflicted Strider",
+        "minLevel":  500,
+        "charmPoints":  50,
+        "effort":  "Medium",
+        "rapidRecommended":  "No",
+        "location":  "Antrum of the Fallen",
+        "notes":  "-"
+    },
+    {
+        "name":  "Agrestic Chicken",
+        "minLevel":  300,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "Yes",
+        "location":  "Bounac",
+        "notes":  "Fire bombs"
+    },
+    {
+        "name":  "Albino Dragon",
+        "minLevel":  200,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Various",
+        "notes":  "Best shared as part of a bossing group"
+    },
+    {
+        "name":  "Amazon",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Amazon Camp",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ancient Scarab",
+        "minLevel":  50,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Mother of Scarabs Lair",
+        "notes":  "-"
+    },
+    {
+        "name":  "Angry Sugar Fairy",
+        "minLevel":  300,
+        "charmPoints":  50,
+        "effort":  "High",
+        "rapidRecommended":  "No",
+        "location":  "Dessert Dungeons",
+        "notes":  "-"
+    },
+    {
+        "name":  "Animated Feather",
+        "minLevel":  400,
+        "charmPoints":  50,
+        "effort":  "Medium",
+        "rapidRecommended":  "No",
+        "location":  "Ice Library",
+        "notes":  "-"
+    },
+    {
+        "name":  "Animated Snowman",
+        "minLevel":  100,
+        "charmPoints":  25,
+        "effort":  "High",
+        "rapidRecommended":  "No",
+        "location":  "Winterlight Solstice",
+        "notes":  "Needs big organised group"
+    },
+    {
+        "name":  "Arachnophobica",
+        "minLevel":  300,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Buried Cathedral -1 or -3, Haunted House",
+        "notes":  "-"
+    },
+    {
+        "name":  "Arctic Faun",
+        "minLevel":  50,
+        "charmPoints":  25,
+        "effort":  "Medium",
+        "rapidRecommended":  "Yes",
+        "location":  "Arctic Faun's Island",
+        "notes":  "Random chance of shipwreck"
+    },
+    {
+        "name":  "Armadile",
+        "minLevel":  400,
+        "charmPoints":  50,
+        "effort":  "High",
+        "rapidRecommended":  "Helpful",
+        "location":  "Warzone 1",
+        "notes":  "Most in east section"
+    },
+    {
+        "name":  "Askarak Demon",
+        "minLevel":  100,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "Helpful",
+        "location":  "Demonwar Crypt",
+        "notes":  "-"
+    },
+    {
+        "name":  "Askarak Lord",
+        "minLevel":  200,
+        "charmPoints":  25,
+        "effort":  "High",
+        "rapidRecommended":  "Yes",
+        "location":  "Demonwar Crypt",
+        "notes":  "-"
+    },
+    {
+        "name":  "Askarak Prince",
+        "minLevel":  200,
+        "charmPoints":  25,
+        "effort":  "Extreme",
+        "rapidRecommended":  "Yes",
+        "location":  "Demonwar Crypt",
+        "notes":  "-"
+    },
+    {
+        "name":  "Assassin",
+        "minLevel":  30,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "Helpful",
+        "location":  "Dark Cathedral -2",
+        "notes":  "-"
+    },
+    {
+        "name":  "Azure Frog",
+        "minLevel":  30,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Laguna Islands",
+        "notes":  "-"
+    },
+    {
+        "name":  "Badger",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Baleful Bunny",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bandit",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bane Bringer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bane of Light",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Banshee",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Barbarian Bloodwalker",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Barbarian Brutetamer",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Barbarian Headsplitter",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Barbarian Skullhunter",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Barkless Devotee",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Barkless Fanatic",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bashmu",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bat",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bear",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Behemoth",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bellicose Orger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Berrypest",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Berserker Chicken",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Betrayed Wraith",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Biting Book",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Black Sheep",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Black Sphinx Acolyte",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blemished Spawn",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blightwalker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bloated Man-Maggot",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blood Beast",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blood Crab",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blood Hand",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blood Priest",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Blue Djinn",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bluebeak",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Boar",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Boar Man",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bog Frog",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bog Raider",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bonebeast",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bonelord",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bony Sea Devil",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Boogy",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Brachiodemon",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Brain Squid",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Braindeath",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bramble Wyrmling",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Branchy Crawler",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Breach Brood",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bride of Night",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Brimstone Bug",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Brinebrute Inferniarch",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Broken Shaper",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Broodrider Inferniarch",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bug",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bulltaur Alchemist",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bulltaur Brute",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Bulltaur Forgepriest",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Burning Book",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Burning Gladiator",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Burster Spectre",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Butterfly (Blue)",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Butterfly (Purple)",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Butterfly (Red)",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cake Golem",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Calamary",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Candy Floss Elemental",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Candy Horror",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Capricious Phantom",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Carniphila",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Carnivostrich",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Carrion Worm",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cat",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cave Chimera",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cave Devourer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cave Parrot",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cave Rat",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Centipede",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Chakoya Toolshaper",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Chakoya Tribewarden",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Chakoya Windcaller",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Chasm Spawn",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Chicken",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Chocolate Blob",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Choking Fear",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cinder Wyrmling",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Clay Guardian",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cliff Strider",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cloak of Terror",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Clomp",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cobra",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cobra Assassin",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cobra Scout",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cobra Vizier",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Converter",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Coral Frog",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Corym Charlatan",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Corym Skirmisher",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Corym Vanguard",
+        "minLevel":  50,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "Venore",
+        "notes":  "https://imgur.com/W6hPLXL"
+    },
+    {
+        "name":  "Courage Leech",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cow",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crab",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crape Man",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crawler",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crazed Beggar",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crazed Summer Rearguard",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crazed Summer Vanguard",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crazed Winter Rearguard",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crazed Winter Vanguard",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cream Blob",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crimson Frog",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crocodile",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crusader",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crustacea Gigantica",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crypt Defiler",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crypt Shambler",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crypt Warden",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crypt Warrior",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crystal Spider",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crystal Wolf",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Crystalcrusher",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cult Believer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cult Enforcer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cult Scholar",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cunning Werepanther",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cursed Ape",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cursed Book",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cursed Prospector",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cyclops",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cyclops Drone",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Cyclops Smith",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Damaged Crystal Golem",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Damaged Worker Golem",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dark Apprentice",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dark Carnisylvan",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dark Faun",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dark Magician",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dark Monk",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dark Torturer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Darklight Construct",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Darklight Emitter",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Darklight Matter",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Darklight Source",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Darklight Striker",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dawnfire Asura",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Death Blob",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Death Priest",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deathling Scout",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deathling Spellsinger",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Brawler",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Elite",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Guard",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Master Librarian",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Scout",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Spellsinger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Tyrant",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Warrior",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepling Worker",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepsea Blood Crab",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deepworm",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Deer",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Defiler",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Demon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Demon Outcast",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Demon Parrot",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Demon Skeleton",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Destroyer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Devourer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Diabolic Imp",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Diamond Servant",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Diamond Servant Replica",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dire Penguin",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Diremaw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Distorted Phantom",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dog",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Doom Deer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Doomsday Cultist",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dragolisk",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dragon",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dragon Hatchling",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dragon Lord",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dragon Lord Hatchling",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dragonling",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Draken Abomination",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Draken Elite",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Draken Spellweaver",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Draken Warmaster",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Draptor",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dread Intruder",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Drillworm",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dromedary",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Druid\u0027s Apparition",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dryad",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Duskbringer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dwarf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dwarf Geomancer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dwarf Guard",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dwarf Henchman",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dwarf Soldier",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dworc Fleshhunter",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dworc Shadowstalker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dworc Venomsniper",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Dworc Voodoomaster",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Earth Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Efreet",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elder Bonelord",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elder Forest Fury",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elder Mummy",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elder Wyrm",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elephant",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elf Arcanist",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elf Overseer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Elf Scout",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Emerald Damselfly",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Emerald Tortoise",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Energetic Book",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Energuardian of Tales",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Energy Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Enfeebled Silencer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Enlightened of the Cult",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Enraged Crystal Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Enslaved Dwarf",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Eternal Guardian",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Evil Prospector",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Evil Sheep",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Evil Sheep Lord",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Execowtioner",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Exotic Bat",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Exotic Cave Spider",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Eyeless Devourer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Falcon Knight",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Falcon Paladin",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Faun",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Feral Sphinx",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Feral Werecrocodile",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Feverish Citizen",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Feversleep",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Filth Toad",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Fire Devil",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Fire Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Firestarter",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Fish",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Flamingo",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Flimsy Lost Soul",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Floating Savant",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Flying Book",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Foam Stalker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Forest Fury",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Fox",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frazzlemaw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Freakish Lost Soul",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frost Dragon",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frost Dragon Hatchling",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frost Flower Asura",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frost Giant",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frost Giantess",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Frost Troll",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Fruit Drop",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Furious Fire Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Furious Troll",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Fury",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gang Member",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gargoyle",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gazer",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gazer Spectre",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ghastly Dragon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ghost",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ghost Wolf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ghoul",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ghoulish Hyaena",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Giant Spider",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gingerbread Man",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Girtablilu Warrior",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gladiator",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gloom Maw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gloom Wolf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Glooth Anemone",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Glooth Bandit",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Glooth Blob",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Glooth Brigand",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Glooth Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gnarlhound",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goblin",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goblin Assassin",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goblin Leader",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goblin Scavenger",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goggle Cake",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Golden Servant",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Golden Servant Replica",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goldhanded Cultist",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Goldhanded Cultist Bride",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gore Horn",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gorerilla",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gorger Inferniarch",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gozzler",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Grave Guard",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Grave Robber",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gravedigger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Green Djinn",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Green Frog",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Grim Reaper",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Grimeleech",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Grynch Clan Goblin",
+        "minLevel":  0,
+        "charmPoints":  10,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Gryphon",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Guardian of Tales",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Guzzlemaw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hand of Cursed Fate",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Harpy",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Haunted Dragon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Haunted Treeling",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hawk Hopper",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Headpecker",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Headwalker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hellfire Fighter",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hellflayer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hellhound",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hellhunter Inferniarch",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hellspawn",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Herald of Gloom",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hero",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hibernal Moth",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hideous Fungus",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "High Voltage Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hive Overseer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Honey Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Honour Guard",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Horse (Brown)",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Horse (Grey)",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Horse (Taupe)",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hot Dog",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hulking Carnisylvan",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hulking Prehemoth",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Humongous Fungus",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hunter",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Husky",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hyaena",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Hydra",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ice Dragon",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ice Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ice Witch",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Icecold Book",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iks Ahpututu",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iks Aucar",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iks Chuka",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iks Churrascan",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iks Pututu",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iks Yapunac",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Infected Weeper",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Infernal Demon",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Infernal Frog",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Infernal Phantom",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Infernalist",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ink Blob",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ink Splash",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Insane Siren",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Insect Swarm",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Insectoid Scout",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Insectoid Worker",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Instable Breach Brood",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Instable Sparkion",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iron Servant",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Iron Servant Replica",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ironblight",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Island Troll",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Jellyfish",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Juggernaut",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Jungle Moa",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Juvenile Bashmu",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Killer Caiman",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Killer Rabbit",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Knight\u0027s Apparition",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Knowledge Elemental",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Kollos",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Kongra",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lacewing Moth",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ladybug",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lamassu",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lancer Beetle",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Larva",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lava Golem",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lava Lurker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lavafungus",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lavaworm",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Leaf Golem",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lich",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Liodile",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lion",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lion Hydra",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Little Corym Charlatan",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Chosen",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Dragon Priest",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard High Guard",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Legionnaire",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Magistratus",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Noble",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Sentinel",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Snakecharmer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Templar",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lizard Zaogun",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Loricate Orger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lost Basher",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lost Berserker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lost Exile",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lost Husher",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lost Soul",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lost Thrower",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Lumbering Carnivor",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mad Scientist",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Magma Crawler",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Makara",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mammoth",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Manta Ray",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Manticore",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mantosaurus",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Many Faces",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Marid",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Marsh Stalker",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Massive Earth Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Massive Energy Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Massive Fire Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Massive Water Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mean Lost Soul",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Meandering Mushroom",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Medusa",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mega Dragon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Menacing Carnivor",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mercurial Menace",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mercury Blob",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Merlkin",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Metal Gargoyle",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Midnight Asura",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Midnight Panther",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Midnight Spawn",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Midnight Warrior",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Amazon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Archer",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Cult Follower",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Cult Prophet",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Cult Zealot",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Guard",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Hunter",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Invader",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Minotaur Mage",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Misguided Bully",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Misguided Thief",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mitmah Scout",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mitmah Seer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Modified Gnarlhound",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mole",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Monk",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Monk\u0027s Apparition",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mooh\u0027Tah Warrior",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Moohtant",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mould Phantom",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mummy",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mushroom Sniffer",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mutated Bat",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mutated Human",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mutated Rat",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mutated Tiger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Mycobiontic Beetle",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Naga Archer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Naga Warrior",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Necromancer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nibblemaw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nightfiend",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nighthunter",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nightmare",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nightmare Scion",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nightslayer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nightstalker",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Noble Lion",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nomad (Basic)",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nomad (Blue)",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nomad (Female)",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Norcferatu Heartless",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Norcferatu Nightweaver",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Northern Pike",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Novice of the Cult",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Noxious Ripptor",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Nymph",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ogre Brute",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ogre Rowdy",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ogre Ruffian",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ogre Sage",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ogre Savage",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ogre Shaman",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Omnivora",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Oozing Carcass",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Oozing Corpus",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Berserker",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Cult Fanatic",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Cult Inquisitor",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Cult Minion",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Cult Priest",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Cultist",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Leader",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Marauder",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Rider",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Shaman",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Spearman",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Warlord",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orc Warrior",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orchid Frog",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orclops Bloodbreaker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orclops Doomhauler",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orclops Ravager",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orewalker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Orger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Paladin\u0027s Apparition",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Panda",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Parder",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Parrot",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Penguin",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Percht",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Phantasm",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pig",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pigeon",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirat Bombardier",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirat Cutthroat",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirat Mate",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirat Scoundrel",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirate Buccaneer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirate Corsair",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirate Cutthroat",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirate Ghost",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirate Marauder",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pirate Skeleton",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pixie",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Plaguesmith",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Poacher",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Poison Spider",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Poisonous Carnisylvan",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Polar Bear",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Pooka",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Priestess",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Priestess of the Wild Sun",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Putrid Mummy",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Constrictor",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Constrictor Scout",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Hydromancer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Hydromancer Scout",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Looter",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Mantassin",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Mantassin Scout",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Pincher",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Pincher Scout",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Plunderer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Predator",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Predator Scout",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Quara Raider",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rabbit",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rabid Wolf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rage Squid",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ragged Rabid Wolf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Raging Fire",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rat",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ravenous Lava Lurker",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Reality Reaver",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Redeemed Soul",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Renegade Knight",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Renegade Quara Constrictor",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Renegade Quara Hydromancer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Renegade Quara Mantassin",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Renegade Quara Pincher",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Renegade Quara Predator",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Retching Horror",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rhindeer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Ripper Spectre",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Roaring Lion",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Roast Pork",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rootthing Amber Shaper",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rootthing Bug Tracker",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rootthing Nutshell",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rorc",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rot Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rotten Golem",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rotten Man-Maggot",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rotworm",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Rustheap Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sabretooth",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sacred Spider",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Salamander",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sandcrawler",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sandstone Scorpion",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Scarab",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Schiach",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Scorpion",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sea Serpent",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Seacrest Serpent",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Seagull",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Serpent Spawn",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shaburak Demon",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shaburak Lord",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shaburak Prince",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shadow Hound",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shadow Pupil",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shaper Matriarch",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shark",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sheep",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shell Drake",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shock Head",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Shrieking Cry-Stal",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sibang",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sight of Surrender",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Silencer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Silver Rabbit",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sineater Inferniarch",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Skeleton",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Skeleton Elite Warrior",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Skeleton Warrior",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Skunk",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Slime",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Slug",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Smuggler",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Snake",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Son of Verminor",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sopping Carcass",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sopping Corpus",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sorcerer\u0027s Apparition",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Soul-Broken Harbinger",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Souleater",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sparkion",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spectre",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spellreaper Inferniarch",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sphinx",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spider",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spidris",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spidris Elite",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spiky Carnivor",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spit Nettle",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Spitter",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Squid Warden",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Squidgy Slime",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Squirrel",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stabilizing Dread Intruder",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stabilizing Reality Reaver",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stalker",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stalking Stalk",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stampor",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Starving Wolf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stone Devourer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stone Golem",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stone Rhino",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Stonerefiner",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Streaked Devourer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sugar Cube",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sugar Cube Worker",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sulphider",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Sulphur Spouter",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Swamp Troll",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Swampling",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Swan Maiden",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Swarmer",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tainted Soul",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tarantula",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tarnished Spirit",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Terramite",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Terrified Elephant",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Terror Bird",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Terrorsleep",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Thanatursus",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Thornback Tortoise",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Thornfire Wolf",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tiger",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "https://imgur.com/sgkcxVz"
+    },
+    {
+        "name":  "Toad",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tomb Servant",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tortoise",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tremendous Tyrant",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Troll",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Troll Champion",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Troll Guard",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Troll Legionnaire",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "True Dawnfire Asura",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "True Frost Flower Asura",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "True Midnight Asura",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Truffle",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Truffle Cook",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Tunnel Tyrant",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Turbulent Elemental",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Twisted Pooka",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Twisted Shaper",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Two-Headed Turtle",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Cavebear",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Dragon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Elite Gladiator",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Gladiator",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Jester",
+        "minLevel":  0,
+        "charmPoints":  10,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Mine Worker",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undead Prospector",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Undertaker",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Usurper Archer",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Usurper Knight",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Usurper Warlock",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Valkyrie",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vampire",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vampire Bride",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vampire Pig",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vampire Viscount",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Varg",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Varnished Diremaw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Venerable Girtablilu",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vexclaw",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vibrant Phantom",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vicious Manbat",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vicious Squire",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vile Grandmaster",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Vulcongra",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wafer Paper Butterfly",
+        "minLevel":  0,
+        "charmPoints":  1,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wailing Widow",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Walker",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Walking Pillar",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wandering Pillar",
+        "minLevel":  0,
+        "charmPoints":  100,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "War Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "War Wolf",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wardragon",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Warlock",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wasp",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Waspoid",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Water Buffalo",
+        "minLevel":  0,
+        "charmPoints":  30,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Water Elemental",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Weakened Frazzlemaw",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Weeper",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werebadger",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werebear",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wereboar",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werecrocodile",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werefox",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werehyaena",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werehyaena Shaman",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werelion",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werelioness",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werepanther",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Weretiger",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Werewolf",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "White Deer",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "White Lion",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "White Shade",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "White Tiger",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "White Weretiger",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wiggler",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wild Horse",
+        "minLevel":  0,
+        "charmPoints":  10,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wild Warrior",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wilting Leaf Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Winter Wolf",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wisp",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Witch",
+        "minLevel":  0,
+        "charmPoints":  15,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wolf",
+        "minLevel":  0,
+        "charmPoints":  5,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Worker Golem",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Worm Priestess",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wyrm",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Wyvern",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Yeti",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Yielothax",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Young Goanna",
+        "minLevel":  0,
+        "charmPoints":  50,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Young Sea Serpent",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    },
+    {
+        "name":  "Zombie",
+        "minLevel":  0,
+        "charmPoints":  25,
+        "effort":  "Low",
+        "rapidRecommended":  "No",
+        "location":  "-",
+        "notes":  "-"
+    }
+]

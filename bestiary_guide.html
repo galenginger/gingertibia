@@ -1,0 +1,106 @@
+---
+layout: default
+title: TibiaPal.com - Bestiary Guide
+scripts: <script src="scripts/bestiary_guide.js"></script>
+---
+
+<button type="button" class="expandable-div">How to use this guide</button>
+<div class="expandable-div-content">
+    <ol id="align-left">
+        <li>'Min. Level' column explanation...</li>
+        <li>Effort explanation... extreme/high/medium/low</li>
+        <li>Guide for hardcore bestiary grinders/maximum completion purpose explanation...</li>
+        <li>Teamhunt vs Solo</li>
+    </ol>
+</div>
+
+<div class="bestiary-filter-buttons">
+    <button type="button" id="selectAllFiltersBtn" class="bestiary-filter-btn">Select All Filters</button>
+    <button type="button" id="unselectAllFiltersBtn" class="bestiary-filter-btn">Unselect All Filters</button>
+</div>
+
+<div class="bestiary-filter-row">
+    <label class="bestiary-filter-label">Charm Points:</label>
+    <div class="bestiary-checkbox-container">
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="1" checked> 1
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="5" checked> 5
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="10" checked> 10
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="15" checked> 15
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="25" checked> 25
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="30" checked> 30
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="50" checked> 50
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="charm-point-filter" value="100" checked> 100
+        </label>
+    </div>
+</div>
+<div class="bestiary-filter-row">
+    <label class="bestiary-filter-label">Effort:</label>
+    <div class="bestiary-checkbox-container">
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="effort-filter" value="Low" checked> Low
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="effort-filter" value="Medium" checked> Medium
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="effort-filter" value="High" checked> High
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="effort-filter" value="Extreme" checked> Extreme
+        </label>
+    </div>
+</div>
+<div class="bestiary-filter-row">
+    <label class="bestiary-filter-label">Rapid:</label>
+    <div class="bestiary-checkbox-container">
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="rapid-filter" value="No" checked> No
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="rapid-filter" value="Helpful" checked> Helpful
+        </label>
+        <label class="bestiary-checkbox-label">
+            <input type="checkbox" class="rapid-filter" value="Yes" checked> Yes
+        </label>
+    </div>
+</div>
+<div class="bestiary-input-row">
+    <label for="monsterSearch" class="bestiary-input-label">Search:</label>
+    <input type="text" id="monsterSearch" class="bestiary-input" placeholder="Filter by monster name...">
+</div>
+
+<div class="bestiary-input-row">
+    <label for="levelFilter" class="bestiary-input-label">Level:</label>
+    <input type="number" id="levelFilter" class="bestiary-input" placeholder="Enter your level to filter anything higher..." min="0">
+</div>
+
+<table class="bestiary_table" id="bestiaryTable">
+    <tr>
+        <th class="sortable-header" data-sort="name">Monster</th>
+        <th class="sortable-header" data-sort="level">Min. Level</th>
+        <th class="sortable-header" data-sort="points">Points</th>
+        <th class="sortable-header" data-sort="effort">Effort</th>
+        <th class="sortable-header" data-sort="rapid">Rapid Recommended?</th>
+        <th class="sortable-header" data-sort="location">Location</th>
+        <th>Notes</th>
+    </tr>
+</table>
+
+<script type="text/javascript">
+    init();
+</script>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TibiaPal.com - Charm Planner</title>
+    <meta name="author" content="Pawel Kusnierek">
+    <meta name="description"
+    content="Tools for MMORPG 'Tibia' - TibiaLootSplit, Charm Planner, Exercise Weapons Calculator, Offline Training Calculator and many, many more.">
+    <meta name="keywords"
+        content="Tibia calculators, Tibia tools, TibiaLootSplit, Tibia Loot Analyser,
+          Tibia fansite, Exercise Weapons Calculator, Stamina Calculator, Imbue Calculator, Exp Share Calculator, Charm Planner, Tibia Charm Guide ">
+    <link rel="shortcut icon" href=/images/crystalcoin.ico type="image/x-icon">
+
+    <!-- css files -->
+    <link rel="stylesheet" href=/css/main.css>
+    
+
+    <!-- javascript files -->
+    <script src="scripts/charm_planner.js"></script>
+    <script src=/scripts/onload.js></script>
+
+    <!-- extra googleapi fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans&display=swap" rel="stylesheet">
+
+    <!-- Analytics and ad related section-->
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-164338286-3"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-164338286-3');
+    </script>
+    <script data-ad-client="ca-pub-2936542406889680" async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+</head>
+
+<body>
+    <main id="page-container">
+        <div id="tibiatrade_low_res">
+            <div class="tibiatrade_span">
+                Featured on <a href="https://tibiatrade.gg/?ref=tibiapal" target="_blank"><b>TibiaTrade</b>:</a>
+            </div>
+            <iframe id="tibiatrade" src="https://tibiatrade.gg/iframe/highlighted/" title="TibiaTrade" loading="lazy" scrolling="no"></iframe>
+        </div>
+    
+        <div id="header">
+            <a href="https://tibiapal.com"> 
+                <img src=/images/mainlogo.png style="width:100px" alt="TibiaPal beaver logo">
+            </a>
+        </div>
+
+        <div id="banner">
+            <span class="tibiatrade_span">Featured on <a href="https://tibiatrade.gg/?ref=tibiapal" target="_blank"><b>TibiaTrade</b>:</a></span>
+            <iframe id="tibiatrade" src="https://tibiatrade.gg/iframe/highlighted/" title="TibiaTrade" loading="lazy" scrolling="no"></iframe>
+                <!--<a href="https://store.steampowered.com/app/2948410/Talus/" target="_blank"> 
+                    <img src=/images/talus/small_capsule.png style="width:300px"  alt="Logo of upcoming ARPG 'Talus'">
+                </a>-->
+        </div>
+        <div id="right-header">
+
+        </div>
+    <nav id="left-sidebar">
+    <div class="nav-section">GENERAL</div>
+        <div class="nav-item"> <a href="/">
+                <div class="nav-image-container"><img class="nav-image" src=/images/icon-news.gif>Latest News</div>
+                </a>
+        </div>
+        <div class="nav-item"><a href="/about">
+                <div class="nav-image-container"><img class="nav-image" src=/images/icon-abouttibia.gif>About & Contact
+                </div>
+                </a>
+        </div>
+        <div class="nav-item"><a href="/donators">
+                <div class="nav-image-container"><img class="nav-image" src=/images/Heart_Pillow.gif>Donators</div></a>
+        </div>
+        <div class="nav-item"><a href="https://tibiatrade.gg/?ref=tibiapal" target="_blank">
+                <div class="nav-image-container"><img class="nav-image" src=/images/tibiatrade_favicon.png>TibiaTrade.gg - Partner Fansite</div>
+                </a>
+        </div>
+    </div>
+
+    <div class="nav-section">TOOLS</div>
+    <div class="nav-item"><a href="/tibialootsplit">
+            <div class="nav-image-container"><img class="nav-image" src=/images/crystalcoin.ico>TibiaLootSplit</div>
+        </a></div>
+    <div class="active nav-item"><a href="/charm_planner">
+            <div class="nav-image-container"><img class="nav-image" src=/images/charms/vampiric_embrace.png>Charm Planner</div>
+        </a></div>
+    <div class="nav-item"><a href="https://tibiatrade.gg/wheel-of-destiny/?ref=tibiapal" target="_blank">
+        <div class="nav-image-container"><img class="nav-image" src=/images/tibiatrade_favicon.png>Wheel of Destiny Examples</div>
+        </a></div>
+    <!--<div class="nav-item"><a href="/fiend_map">
+        <div class="nav-image-container"><img class="nav-image" src=/images/old_map.gif>Fiend Map</div>
+        </a></div>-->
+    </div>
+    <!--<div class="nav-item"><a href="../wheelpresets">
+                    <div class="nav-image-container"><img class="nav-image" src=/images/Wheel.gif><span id="new-homepage">NEW!</span>Wheel Presets</div>
+                </a></div>-->
+
+    <div class="nav-section">GUIDES / REFERENCES</div>
+    <div class="nav-item"><a href="/hunting">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Sword.gif>Hunting
+                Places</div>
+        </a></div>
+<div class="nav-item"><a href="/equipment">
+        <div class="nav-image-container"><img class="nav-image" src=/images/equipment.gif>Vocation Equipment Reference
+        </div></a> </div>
+<div class="nav-item"><a href="/deliveries">
+        <div class="nav-image-container"><img class="nav-image" src=/images/Weekly.png>Weekly Deliveries
+        </div></a> </div>
+    <div class="nav-item"><a href="/bestiary">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Bestiary_Betterment.gif>Bestiary
+                Reference</div>
+        </a> </div>
+    <!--<div class="nav-item"><a href="/bestiary_guide">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Bestiary_Betterment.gif>Bestiary Guide</div>
+        </a> </div>-->
+
+    <div class="nav-item"><a href="/bosstiary">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Falcon_Greaves.gif>Bosstiary Reference
+            </div>
+        </a> </div>
+    <div class="nav-item"><a href="https://www.youtube.com/kusnierr" target="_blank">
+            <div class="nav-image-container"><img class="nav-image" src=/images/youtube-icon.png>YouTube Videos &
+                Guides</div>
+        </a></div>
+    </div>
+
+    <div class="nav-section">CALCULATORS</div>
+    <div class="nav-item"><a href="/exercise">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Exercise_Wand.gif>Exercise
+                Weapons Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/offlinetraining">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Skill_Trainer.gif>Training
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/imbue">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Imbuing_Shrine.gif>Imbue
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/weekly_tasks">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Weekly.png>Weekly Task Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/charm_calculator">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Overpower.png>Charms Damage
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/expshare">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Bricklayers.gif>Exp Share
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/stamina">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Staminafull.png>Stamina
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/bless">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Solitude_Charm.gif>Bless
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/expcalculator">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Demon.gif>Levelling
+                Calculator</div>
+        </a></div>
+    <div class="nav-item"><a href="/leech">
+            <div class="nav-image-container"><img class="nav-image" src=/images/Leech.gif>Leech Calculator
+            </div>
+        </a></div>
+
+    <div class="right-sidebar-item" id="Rashid">
+        <!--<img src=/images/Rashid.gif style="width:45%" alt="Rashid NPC">
+        <br>
+        <div id="rashid-city">Unavailable...</div>!-->
+    </div>
+</nav>
+    
+    <!-- Navigation toggle button for mobile -->
+    <button class="nav-toggle" onclick="toggleNavigation()" style="display: none;">☰ Menu</button>
+    
+    <section id="main-content">
+    <p id="charm_planner_info">
+    <span style="color: gold"><b>HOW TO USE:</b></span> Left/right click to add/remove charm stage.
+</p>
+<br>
+
+<p class="planner_para" id="max_charm_points_para">
+    <label id="max_charm_points_label" for="max_charm_points">(Optional) Your Charm Points:</label>
+    <input type="text" id="max_charm_points" name="max_charm_points" placeholder="Charm points, e.g. 7500"
+        autocomplete="off"><br>
+</p>
+
+<p class="planner_para" id="charm_planner_summary_total">
+    Total <b>Major</b> charm points used: <b>0</b>
+</p>
+<br>
+<p class="planner_para" id="charm_planner_summary_total_echoes">
+    Total <b>Minor</b> charm points used: <b>0</b>
+</p>
+<br>
+<p class="planner_para" id="charm_planner_summary_total_echoes_leftover">
+    Total <b>Minor</b> charm points available: <b>100</b>
+</p>
+<br>
+<p class="planner_para" id="assigned_majors">
+    Assigned <b>Major</b> charms:
+    </p>
+<br>
+<p class="planner_para" id="assigned_minors">
+    Assigned <b>Minor</b> charms:
+</p>
+<p class="planner_para" id="charm_description">
+    Charm Description: 
+</p>
+<p class="planner_para" id="error_message">
+    Error Message:
+</p>
+<br>
+<div id="reset_button_container">
+    <input type="submit" id="reset_charms" value="Reset All" onclick="event.preventDefault(); reset_charms()" />
+</div>
+<br>
+
+<!-- Tab links -->
+<div class="charm_tab">
+  <button class="tablinks active" onclick="show_tab(event, 'Major Charms')">Major Charms</button>
+  <button class="tablinks" onclick="show_tab(event, 'Minor Charms')">Minor Charms</button>
+</div>
+
+<!-- Tab content -->
+<div id="Major Charms" class="tabcontent">
+      <div id="planner_major_charms">
+        <div class="charm_div" id="low_blow" onclick="charm_pressed('low_blow')" onmouseover="description_on_hover('low_blow')" oncontextmenu="charm_unpressed('low_blow');return false;">
+            <div>Low Blow</div>
+            <img src="/images/charms/low_blow.png" alt="low_blow_charm_image" width="80px">
+            <div id="low_blow_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 800, 1200, 4000</span>
+        </div>
+        <div class="charm_div" id="savage_blow" onclick="charm_pressed('savage_blow')" onmouseover="description_on_hover('savage_blow')" oncontextmenu="charm_unpressed('savage_blow');return false;">
+            <div>Savage Blow</div>
+            <img src="/images/charms/savage_blow.png" alt="savage_blow_charm_image" width="80px">
+            <div id="savage_blow_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 800, 1200, 4000</span>
+        </div>
+        <div class="charm_div" id="overpower" onclick="charm_pressed('overpower')" onmouseover="description_on_hover('overpower')" oncontextmenu="charm_unpressed('overpower');return false;">
+            <div>Overpower</div>
+            <img src="/images/charms/overpower.png" alt="overpower_charm_image" width="80px">
+            <div id="overpower_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 600, 900, 3000</span>
+        </div>
+        <div class="charm_div" id="overflux" onclick="charm_pressed('overflux')" onmouseover="description_on_hover('overflux')" oncontextmenu="charm_unpressed('overflux');return false;">
+            <div>Overflux</div>
+            <img src="/images/charms/overflux.png" alt="overflux_charm_image" width="80px">
+            <div id="overflux_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 600, 900, 3000</span>
+        </div>
+        <div class="charm_div" id="carnage" onclick="charm_pressed('carnage')" onmouseover="description_on_hover('carnage')" oncontextmenu="charm_unpressed('carnage');return false;">
+            <div>Carnage</div>
+            <img src="/images/charms/carnage.png" alt="carnage_charm_image" width="80px">
+            <div id="carnage_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 600, 900, 3000</span>
+        </div>
+        <div class="charm_div" id="parry" onclick="charm_pressed('parry')" onmouseover="description_on_hover('parry')" oncontextmenu="charm_unpressed('parry');return false;">
+            <div>Parry</div>
+            <img src="/images/charms/parry.png" alt="parry_charm_image" width="80px">
+            <div id="parry_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 400, 600, 2000</span>
+        </div>
+        <div class="charm_div" id="dodge" onclick="charm_pressed('dodge')" onmouseover="description_on_hover('dodge')" oncontextmenu="charm_unpressed('dodge');return false;">
+            <div>Dodge</div>
+            <img src="/images/charms/dodge.png" alt="dodge_charm_image" width="80px">
+            <div id="dodge_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 240, 360, 1200</span>
+        </div>
+        <div class="charm_div" id="wound" onclick="charm_pressed('wound')" onmouseover="description_on_hover('wound')" oncontextmenu="charm_unpressed('wound');return false;">
+            <div>Wound</div>
+            <img src="/images/charms/wound.png" alt="wound_charm_image" width="80px">
+            <div id="wound_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 240, 360, 1200</span>
+        </div>
+        <div class="charm_div" id="poison" onclick="charm_pressed('poison')" onmouseover="description_on_hover('poison')" oncontextmenu="charm_unpressed('poison');return false;">
+            <div>Poison</div>
+            <img src="/images/charms/poison.png" alt="poison_charm_image" width="80px">
+            <div id="poison_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 240, 360, 1200</span>
+        </div>
+
+        <div class="charm_div" id="freeze" onclick="charm_pressed('freeze')" onmouseover="description_on_hover('freeze')" oncontextmenu="charm_unpressed('freeze');return false;">
+            <div>Freeze</div>
+            <img src="/images/charms/freeze.png" alt="freeze_charm_image" width="80px">
+            <div id="freeze_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 320, 480, 1600</span>
+        </div>
+        <div class="charm_div" id="zap" onclick="charm_pressed('zap')" onmouseover="description_on_hover('zap')" oncontextmenu="charm_unpressed('zap');return false;">
+            <div>Zap</div>
+            <img src="/images/charms/zap.png" alt="zap_charm_image" width="80px">
+            <div id="zap_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 320, 480, 1600</span>
+        </div>
+        <div class="charm_div" id="curse" onclick="charm_pressed('curse')" onmouseover="description_on_hover('curse')" oncontextmenu="charm_unpressed('curse');return false;">
+            <div>Curse</div>
+            <img src="/images/charms/curse.png" alt="curse_charm_image" width="80px">
+            <div id="curse_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 360, 540, 1800</span>
+        </div>
+        <div class="charm_div" id="enflame" onclick="charm_pressed('enflame')" onmouseover="description_on_hover('enflame')" oncontextmenu="charm_unpressed('enflame');return false;">
+            <div>Enflame</div>
+            <img src="/images/charms/enflame.png" alt="enflame_charm_image" width="80px">
+            <div id="enflame_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 400, 600, 2000</span>
+        </div>
+        <div class="charm_div" id="divine_wrath" onclick="charm_pressed('divine_wrath')" onmouseover="description_on_hover('divine_wrath')" oncontextmenu="charm_unpressed('divine_wrath');return false;">
+            <div>Divine Wrath</div>
+            <img src="/images/charms/divine_wrath.png" alt="divine_wrath_charm_image" width="80px">
+            <div id="divine_wrath_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 600, 900, 3000</span>
+        </div>
+    </div>
+</div>
+
+<div id="Minor Charms" class="tabcontent">
+  <div id="planner_minor_charms">
+        <div class="charm_div" id="fatal_hold" onclick="charm_pressed('fatal_hold')" onmouseover="description_on_hover('fatal_hold')" oncontextmenu="charm_unpressed('fatal_hold');return false;">
+            <div>Fatal Hold</div>
+            <img src="/images/charms/fatal_hold.png" alt="fatal_hold_charm_image" width="80px">
+            <div id="fatal_hold_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="void_inversion" onclick="charm_pressed('void_inversion')" onmouseover="description_on_hover('void_inversion')" oncontextmenu="charm_unpressed('void_inversion');return false;">
+            <div>Void Inversion</div>
+            <img src="/images/charms/void_inversion.png" alt="void_inversion_charm_image" width="80px">
+            <div id="void_inversion_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="vampiric_embrace" onclick="charm_pressed('vampiric_embrace')" onmouseover="description_on_hover('vampiric_embrace')" oncontextmenu="charm_unpressed('vampiric_embrace');return false;">
+            <div>Vampiric Embrace</div>
+            <img src="/images/charms/vampiric_embrace.png" alt="vampiric_embrace_charm_image" width="80px">
+            <div id="vampiric_embrace_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="voids_call" onclick="charm_pressed('voids_call')" onmouseover="description_on_hover('voids_call')" oncontextmenu="charm_unpressed('voids_call');return false;">
+            <div>Void's Call</div>
+            <img src="/images/charms/voids_call.png" alt="voids_call_charm_image" width="80px">
+            <div id="voids_call_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="gut" onclick="charm_pressed('gut')" onmouseover="description_on_hover('gut')" oncontextmenu="charm_unpressed('gut');return false;">
+            <div>Gut</div>
+            <img src="/images/charms/gut.png" alt="gut_charm_image" width="80px">
+            <div id="gut_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="scavenge" onclick="charm_pressed('scavenge')" onmouseover="description_on_hover('scavenge')" oncontextmenu="charm_unpressed('scavenge');return false;">
+            <div>Scavenge</div>
+            <img src="/images/charms/scavenge.png" alt="scavenge_charm_image" width="80px">
+            <div id="scavenge_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="adrenaline_burst" onclick="charm_pressed('adrenaline_burst')" onmouseover="description_on_hover('adrenaline_burst')" oncontextmenu="charm_unpressed('adrenaline_burst');return false;">
+            <div>Adrenaline Burst</div>
+            <img src="/images/charms/adrenaline_burst.png" alt="adrenaline_burst_charm_image" width="80px">
+            <div id="adrenaline_burst_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="cleanse" onclick="charm_pressed('cleanse')" onmouseover="description_on_hover('cleanse')" oncontextmenu="charm_unpressed('cleanse');return false;">
+            <div>Cleanse</div>
+            <img src="/images/charms/cleanse.png" alt="cleanse_charm_image" width="80px">
+            <div id="cleanse_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="cripple" onclick="charm_pressed('cripple')" onmouseover="description_on_hover('cripple')" oncontextmenu="charm_unpressed('cripple');return false;">
+            <div>Cripple</div>
+            <img src="/images/charms/cripple.png" alt="cripple_charm_image" width="80px">
+            <div id="cripple_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="numb" onclick="charm_pressed('numb')" onmouseover="description_on_hover('numb')" oncontextmenu="charm_unpressed('numb');return false;">
+            <div>Numb</div>
+            <img src="/images/charms/numb.png" alt="numb_charm_image" width="80px">
+            <div id="numb_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+        <div class="charm_div" id="bless" onclick="charm_pressed('bless')" onmouseover="description_on_hover('bless')" oncontextmenu="charm_unpressed('bless');return false;">
+            <div>Bless</div>
+            <img src="/images/charms/bless.png" alt="bless_charm_image" width="80px">
+            <div id="bless_stage">Stage: 0</div>
+            <span style="font-size:12px">Cost: 100, 150, 225</span>
+        </div>
+    </div>
+</div>
+    </section>
+    
+    <!--><div class="cookieconsent"
+        style="display:none;position:fixed;padding:20px;left:0;bottom:0;background-color:#000;color:#FFF;text-align:center;width:100%;z-index:99999;">
+        TibiaPal.com uses cookies to ensure you get the best experience possible. By continuing to use this website, you
+        agree to their use. You can find more information about our cookies on our <a href="https://tibiapal.com/about"
+            target="_blank">Privacy Policy</a> page.
+        <a href="" style="color:#CCCCCC;" onclick="event.preventDefault(); cookieConsentClicked()">I Understand</a>
+    </div><!-->
+
+    <!--><div class="adblockpopup"
+        style="display:none;position:fixed;padding:0px;padding-bottom:5px;left:30%;right:40%;top:0;background-color:red;color:#FFF;text-align:center;width:30%;z-index:99999;">
+        Please consider disabling AdBlock or donating a few TCs to 'Kusnierr' to support the site/server costs <3 <br> Thank you! <br>This pop-up will appear once every 30 days.
+        <a href="" style="color:white;" onclick="event.preventDefault(); adBlockPopupClicked()"><br><br>CLOSE</a>
+    </div> <!-->
+
+    <aside id="right-sidebar">
+            <section id="banner-paragraph">
+                <p class="donationparagraph">Join our <b>Discord</b> channel to stay up-to-date!<br>
+                    <a href="https://discord.gg/kbjqY2VRa9" target="_blank">discord.gg/kbjqY2VRa9</a>
+                </p>
+                <br>
+
+                <div id="kick-offline">
+                    <p class="donationparagraph">Follow me on <b>Kick</b>:<br>
+                        <a href="https://www.kick.com/Kusnier" target="_blank">kick.com/Kusnier</a>
+                    </p>
+
+                    <h4><br>Latest <a href="https://www.youtube.com/kusnierr" target="_blank">YouTube</a> Video:</h4>
+                    <iframe src="https://www.youtube.com/embed?listType=playlist&list=PLC0KAO2SnwlREgB3ScVsAK9OeAqwLXq8-" allowfullscreen></iframe>
+                </div>
+                <div id="kick-live" style="display: none">
+                    <h4><br>Live right now on <a href="https://www.kick.com/Kusnier" target="_blank">Kick</a>:</h4>
+                    <iframe src="" height="168" width="300" style="border: none; overflow: hidden;" allow="autoplay; fullscreen" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"> </iframe>
+                </div>
+                <br>
+                <h4><h4>Browser-based idle Tibia: <a href="https://bestiaryarena.com/?t=tibiapal" target="_blank">Bestiary Arena</a></h4>
+                <iframe src="https://bestiaryarena.com/iframe-obs-4?tag=tibiapal" width="277" height="313" scrolling="no" loading="lazy" frameborder="0" title="Bestiary Arena"></iframe>
+
+                <!--<iframe src="https://www.youtube.com/embed?listType=playlist&list=PLC0KAO2SnwlREgB3ScVsAK9OeAqwLXq8-" allowfullscreen></iframe>!-->
+                <!--
+                <div><h2>Wishlist Talus on <a href="https://store.steampowered.com/app/2948410/Talus/" target="_blank">Steam:</a><h2>
+                    <a href="https://store.steampowered.com/app/2948410/Talus/" target="_blank"> 
+                    <img src=/images/talus/classes_showcase.gif style="width:300px" alt="Gif of gameplay from upcoming ARPG 'Talus'">
+                    </a>
+                    <h3><img src=/images/talus/english-flag.png style="width:16px" alt="English Flag"> Talus is a Tibia-like ARPG I'm developing. <br>Visit the Steam page or join our Discord to find out more!<br><br>
+                    <img src=/images/talus/polish-flag.png style="width:16px" alt="Polish Flag"> Talus to Tibijsko-podobna gra ARPG którą dewelopuje. <br>Wejdź na Steam-a lub dołącz do naszego Discorda po więcej info!<br><br>
+                    <img src=/images/talus/portuguese-flag.png style="width:16px" alt="Portuguese Flag"> Talus é um ARPG estilo Tibia que estou desenvolvendo.<br> Visite a página do Steam ou entre no nosso Discord para saber mais!<br><br>
+                    <img src=/images/talus/spanish-flag.png style="width:16px" alt="Spanish Flag"> Talus es un ARPG similar a Tibia que estoy desarrollando.<br> ¡Visite la página de Steam o únase a nuestro Discord para obtener más información!<h3>
+                </div>
+                !--><br><br>
+            </section>
+            <div id="ads-container">
+                
+                <br>
+            </div>
+            <br>
+        </aside>
+        <aside id="left-footer-space"></aside>
+        <footer id="footer"><!--
+            <p id="footerParagraph">
+                Tibia and all products related to Tibia are copyrighted by <a href="https://www.cipsoft.com"
+                    target="_blank">CipSoft GmbH</a>. The official
+                website of Tibia is <a href="https://www.tibia.com" target="_blank">tibia.com</a>.<br><br>
+                Created by Kusnier.
+            </p><br><br>!-->
+        </footer>
+        <aside id="right-footer-space"></aside>
+        </main>
+            <script>
+                //showAdblockPopup(); bump
+            </script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+---
+layout: default
+title: TibiaPal.com - Hunting Places
+scripts: <script src="../scripts/hunting.js"></script>
+---
+
+<style>
+/* Remove scroll elements from number inputs */
+.level-filter::-webkit-outer-spin-button,
+.level-filter::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.level-filter[type=number] {
+    -moz-appearance: textfield;
+}
+</style>
+
+<div class="hunting_tab">
+    <button id="knight" class="tablinks active" onclick="show_tab(event, 'Knight')">Knight</button>
+    <button id="paladin" class="tablinks" onclick="show_tab(event, 'Paladin')">Paladin</button>
+    <button id="mage" class="tablinks" onclick="show_tab(event, 'Mage')">Druid/Sorcerer</button>
+    <button id="monk" class="tablinks" onclick="show_tab(event, 'Monk')">Monk</button>
+    <button id="duo" class="tablinks" onclick="show_tab(event, 'Duo')">Duos</button>
+    <button id="teamhunt" class="tablinks" onclick="show_tab(event, 'Teamhunt')">Teamhunts</button>
+</div>
+
+<div id="Knight" class="tabcontent">
+    <div id="filter_selection">
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="levelFilter_knight" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Character Level:</label>
+            <input type="number" id="levelFilter_knight" class="level-filter" placeholder="Shows spawns suitable for your level..." min="0" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+        </div>
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="weaponTypeFilter_knight" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Weapon Type:</label>
+            <select id="weaponTypeFilter_knight" onchange="apply_weapon_type_filter()" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+                <option value="All">All</option>
+                <option value="Physical">Physical</option>
+                <option value="Ice">Ice</option>
+                <option value="Energy">Energy</option>
+                <option value="Fire">Fire</option>
+                <option value="Earth">Earth</option>
+                <option value="Death">Death</option>
+            </select>
+        </div>
+    </div>
+
+    <table id="hunting_table_knight" class="hunting_table">
+        <tr>
+            <th class="level_row">Level</th>
+            <th class="place_row">Place</th>
+            <th class="exp_row">Raw exp</th>
+            <th class="loot_row">Loot</th>
+            <th class="weapon_row">Weapon Type</th>
+        </tr>
+        {% for hunt in site.data.hunting.soloknight %}
+            <tr>
+                <td>{{ hunt.level }}</td>
+
+                {% if hunt.link != "https://youtu.be/" %}
+                <td><a href="{{ hunt.link }}" target="_blank">{{ hunt.place }}</a></td>
+                {% else %}
+                <td>{{ hunt.place }}</td>
+                {% endif %}
+
+                <td>{{ hunt.raw_exp }}</td>
+                <td>{{ hunt.loot }}</td>
+                <td>{{ hunt.weapon_type }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</div>
+
+<div id="Paladin" class="tabcontent">
+    <div id="filter_selection">
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="levelFilter_paladin" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Character Level:</label>
+            <input type="number" id="levelFilter_paladin" class="level-filter" placeholder="Shows spawns suitable for your level..." min="0" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+        </div>
+    </div>
+
+    <table id="hunting_table_paladin" class="hunting_table">
+        <tr>
+            <th class="level_row">Level</th>
+            <th class="place_row">Place</th>
+            <th class="exp_row">Raw exp</th>
+            <th class="loot_row">Loot</th>
+            <th class="runes_row">Runes/Low Level Ammo</th>
+        </tr>
+        {% for hunt in site.data.hunting.solopaladin %}
+            <tr>
+                <td>{{ hunt.level }}</td>
+
+                {% if hunt.link != "https://youtu.be/" %}
+                <td><a href="{{ hunt.link }}" target="_blank">{{ hunt.place }}</a></td>
+                {% else %}
+                <td>{{ hunt.place }}</td>
+                {% endif %}
+
+                <td>{{ hunt.raw_exp }}</td>
+                <td>{{ hunt.loot }}</td>
+                <td>{{ hunt.runes }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</div>
+
+<div id="Mage" class="tabcontent">
+    <div id="filter_selection">
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="levelFilter_mage" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Character Level:</label>
+            <input type="number" id="levelFilter_mage" class="level-filter" placeholder="Shows spawns suitable for your level..." min="0" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+        </div>
+    </div>
+    <table id="hunting_table_mage" class="hunting_table">
+        <tr>
+            <th class="level_row">Level</th>
+            <th class="place_row">Place</th>
+            <th class="exp_row">Raw exp</th>
+            <th class="loot_row">Loot</th>
+            <th class="runes_row">Runes</th>
+        </tr>
+        {% for hunt in site.data.hunting.solomage %}
+            <tr>
+                <td>{{ hunt.level }}</td>
+
+                {% if hunt.link != "https://youtu.be/" %}
+                <td><a href="{{ hunt.link }}" target="_blank">{{ hunt.place }}</a></td>
+                {% else %}
+                <td>{{ hunt.place }}</td>
+                {% endif %}
+
+                <td>{{ hunt.raw_exp }}</td>
+                <td>{{ hunt.loot }}</td>
+                <td>{{ hunt.runes }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</div>
+
+<div id="Monk" class="tabcontent">
+    <div id="filter_selection">
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="levelFilter_monk" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Character Level:</label>
+            <input type="number" id="levelFilter_monk" class="level-filter" placeholder="Shows spawns suitable for your level..." min="0" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+        </div>
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="weaponTypeFilter_monk" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Weapon Type:</label>
+            <select id="weaponTypeFilter_monk" onchange="apply_weapon_type_filter()" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+                <option value="All">All</option>
+                <option value="Physical">Physical</option>
+                <option value="Energy">Energy</option>
+                <option value="Earth">Earth</option>
+            </select>
+        </div>
+    </div>
+    <table id="hunting_table_monk" class="hunting_table">
+        <tr>
+            <th class="level_row">Level</th>
+            <th class="place_row">Place</th>
+            <th class="exp_row">Raw exp</th>
+            <th class="loot_row">Loot</th>
+            <th class="weapon_row">Weapon Type</th>
+        </tr>
+        {% for hunt in site.data.hunting.solomonk %}
+            <tr>
+                <td>{{ hunt.level }}</td>
+
+                {% if hunt.link != "https://youtu.be/" %}
+                <td><a href="{{ hunt.link }}" target="_blank">{{ hunt.place }}</a></td>
+                {% else %}
+                <td>{{ hunt.place }}</td>
+                {% endif %}
+
+                <td>{{ hunt.raw_exp }}</td>
+                <td>{{ hunt.loot }}</td>
+                <td>{{ hunt.weapon_type }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</div>
+
+<div id="Duo" class="tabcontent">
+    <div id="filter_selection">
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="levelFilter_duo" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Character Level:</label>
+            <input type="number" id="levelFilter_duo" class="level-filter" placeholder="Shows spawns suitable for your level..." min="0" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+        </div>
+    </div>
+    <table id="hunting_table_duo" class="hunting_table">
+        <tr>
+            <th class="level_row">Level</th>
+            <th class="place_row">Place</th>
+            <th class="exp_row">Raw exp</th>
+            <th class="loot_row">Loot</th>
+        </tr>
+        {% for hunt in site.data.hunting.duos %}
+            <tr>
+                <td>{{ hunt.level }}</td>
+
+                {% if hunt.link != "https://youtu.be/" %}
+                <td><a href="{{ hunt.link }}" target="_blank">{{ hunt.place }}</a></td>
+                {% else %}
+                <td>{{ hunt.place }}</td>
+                {% endif %}
+
+                <td>{{ hunt.raw_exp }}</td>
+                <td>{{ hunt.loot }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</div>
+
+<div id="Teamhunt" class="tabcontent">
+    <div id="filter_selection">
+        <div style="margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <label for="levelFilter_teamhunt" style="color: #ebebeb; margin-right: 10px; font-weight: bold; min-width: 120px;">Character Level:</label>
+            <input type="number" id="levelFilter_teamhunt" class="level-filter" placeholder="Shows spawns suitable for your level..." min="0" style="padding: 8px; width: 240px; background-color: #061021; color: #ebebeb; border: 1px solid #2d8cf8b6; border-radius: 4px;">
+        </div>
+    </div>
+    <table id="hunting_table_teamhunt" class="hunting_table">
+        <tr>
+            <th class="level_row">Level</th>
+            <th class="place_row">Place</th>
+            <th class="exp_row">Raw exp</th>
+            <th class="loot_row">Loot</th>
+        </tr>
+        {% for hunt in site.data.hunting.teamhunt %}
+            <tr>
+                <td>{{ hunt.level }}</td>
+
+                {% if hunt.link != "https://youtu.be/" %}
+                <td><a href="{{ hunt.link }}" target="_blank">{{ hunt.place }}</a></td>
+                {% else %}
+                <td>{{ hunt.place }}</td>
+                {% endif %}
+
+                <td>{{ hunt.raw_exp }}</td>
+                <td>{{ hunt.loot }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</div>

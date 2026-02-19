@@ -1,0 +1,80 @@
+.deliveries_tab
+    overflow: hidden
+
+.deliveries_tab button
+    border: 1px solid #cbd4ff
+    background-color: inherit
+    float: left
+    outline: none
+    cursor: pointer
+    padding: 14px 16px
+    transition: 0.3s
+    width: 33.33%
+    color: #ccc
+    font-size: 14px
+    font-weight: bold
+    font-family: Verdana, Arial, Times New Roman, sans-serif
+    box-sizing: border-box
+
+.deliveries_tab button:hover
+    background-color: #14356d
+
+.deliveries_tab button.active
+    background-color: #1c4b9b
+
+.deliveries_table
+    display: initial
+    width: auto
+    text-align: left
+
+.deliveries_table th
+    width: auto
+    padding: 8px
+
+.deliveries_table td
+    padding-top: 4px
+    padding-bottom: 4px
+    padding: 8px
+
+.deliveries_table tbody tr:nth-child(even)
+    background-color: #0d1e38
+
+.tabcontent
+    padding-top: 10px
+    display: none
+    border-top: none
+
+// Delivery-specific sortable header styles
+.delivery-sortable-header
+    cursor: pointer
+    position: relative
+    user-select: none
+    transition: background-color 0.2s ease
+    padding-right: 40px // Make room for the arrow
+
+.delivery-sortable-header::after
+    content: "↕"
+    position: absolute
+    right: 2px
+    top: 50%
+    transform: translateY(-50%)
+    color: #888
+    font-size: 12px
+    transition: color 0.2s ease
+
+.delivery-sortable-header:hover
+    background-color: #14356d
+
+.delivery-sortable-header:hover::after
+    color: #4CAF50
+
+.delivery-sortable-header.delivery-sort-asc::after
+    content: " ▲"
+    color: #4CAF50
+    font-weight: bold
+
+.delivery-sortable-header.delivery-sort-desc::after
+    content: " ▼"
+    color: #4CAF50
+    font-weight: bold
+
